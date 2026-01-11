@@ -1,0 +1,99 @@
+body {
+    background-color: #121212;
+    background-image: linear-gradient(to bottom, rgba(18, 18, 18, 0.9), rgba(18, 18, 18, 0.95)), 
+                    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-attachment: fixed;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.accent-color {
+    color: #39FF14; 
+}
+
+.hero-section {
+    min-height: 80vh;
+}
+
+.social-icon {
+    width: 45px;
+    height: 45px;
+    border: 1px solid #39FF14;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #39FF14;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icon:hover {
+    background-color: #39FF14;
+    color: #000;
+    transform: translateY(-5px);
+}
+
+.btn-accent {
+    background-color: #39FF14;
+    color: #000;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+.btn-accent:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.btn-outline-accent {
+    border: 2px solid #39FF14;
+    color: #39FF14;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+.hexagon-wrapper {
+    filter: drop-shadow(0 0 20px rgba(57, 255, 20, 0.3));
+}
+
+.hexagon-shape {
+    width: 320px;
+    height: 380px;
+    background: #39FF14;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hexagon-inner {
+    width: 96%;
+    height: 96%;
+    background: #1a1a1a;
+    clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+    overflow: hidden;
+}
+
+.hexagon-inner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#contact h5 {
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Add some padding to sections so the navbar doesn't cover the titles */
+section {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
